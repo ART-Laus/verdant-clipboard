@@ -103,7 +103,6 @@ backend/       Python daemon and CLI (mirrored from clipboard/backend)
 tests/         backend unit tests
 config/        Theme, Settings and UIState singletons for the demo host
 shell.qml      demo host
-nix/           Home Manager module
 ```
 
 ## License
