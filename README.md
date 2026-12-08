@@ -21,7 +21,7 @@ This repository is a standalone mirror of the clipboard component from
 
 ## Requirements
 
-- A Wayland compositor.
+- Hyprland (the panel uses `HyprlandFocusGrab` and `hyprctl`).
 - `wl-clipboard` (`wl-copy`, `wl-paste`), `wtype`, ImageMagick (`magick`).
 - Quickshell.
 - `JetBrainsMono Nerd Font` for icons and a color emoji font for the picker.
