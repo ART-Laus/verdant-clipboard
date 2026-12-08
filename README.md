@@ -40,7 +40,8 @@ From a clone:
 ```sh
 git clone https://github.com/ART-Laus/verdant-clipboard
 cd verdant-clipboard
-python3 backend/verdant_clipboard.py daemon &
+./scripts/verdant-clipboard daemon &
+export VERDANT_CLIPBOARD_CTL="$PWD/scripts/verdant-clipboard-ctl"
 quickshell -p .
 ```
 
@@ -101,6 +102,7 @@ python3 -m unittest discover -s tests -v
 clipboard/     QML component sources (mirrored from clipboard/shell)
 backend/       Python daemon and CLI (mirrored from clipboard/backend)
 tests/         backend unit tests
+scripts/       non-Nix wrappers for the daemon and CLI
 config/        Theme, Settings and UIState singletons for the demo host
 shell.qml      demo host
 ```
